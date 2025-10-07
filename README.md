@@ -6,7 +6,7 @@ Project based on this tutorial: [React y Supabase, Aplicacion completa - Auth y 
 
 
 
-You need the following database table schema in supabase:
+You need the following database table schema in supabase (Task table):
 
 | Name       | Description    | Data Type                  | Format        | Nullable |
 | ---------- | -------------- | -------------------------- | ------------- | -------- |
